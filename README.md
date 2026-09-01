@@ -1,5 +1,7 @@
 # python-practice-
 programs and exercises while learning python..
+
+#simple calculator
  
 
 Num_1 = float(input("Enter 1st num : "))
